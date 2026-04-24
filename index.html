@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ТРИКОЛОР — Настройка и ремонт техники</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Manrope',sans-serif;
+background:#f5f5f3;
+color:#111;
+line-height:1.5;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+header{
+padding:30px 0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+background:#f5f5f3;
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#111;
+font-size:15px;
+transition:0.3s;
+}
+
+nav a:hover{
+opacity:0.6;
+}
+
+.hero{
+padding:80px 0;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.hero h1{
+font-size:64px;
+line-height:1.1;
+margin-bottom:25px;
+}
+
+.hero p{
+font-size:18px;
+color:#666;
+margin-bottom:35px;
+max-width:500px;
+}
+
+.btn{
+display:inline-block;
+padding:18px 36px;
+background:#111;
+color:white;
+text-decoration:none;
+border-radius:12px;
+transition:0.3s;
+}
+
+.btn:hover{
+opacity:0.85;
+}
+
+.hero img{
+width:100%;
+border-radius:28px;
+height:600px;
+object-fit:cover;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+padding-bottom:80px;
+}
+
+.stat{
+background:white;
+padding:40px;
+border-radius:24px;
+text-align:center;
+}
+
+.stat h2{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.stat p{
+color:#666;
+}
+
+.services{
+padding:80px 0;
+}
+
+.section-title{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.section-sub{
+color:#666;
+margin-bottom:50px;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.service{
+background:white;
+padding:35px;
+border-radius:22px;
+transition:0.3s;
+}
+
+.service:hover{
+transform:translateY(-5px);
+}
+
+.service h3{
+margin-bottom:15px;
+font-size:22px;
+}
+
+.service p{
+color:#666;
+}
+
+.advantages{
+padding:80px 0;
+}
+
+.adv-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.adv{
+background:white;
+padding:35px;
+border-radius:22px;
+}
+
+.adv h3{
+margin-bottom:15px;
+}
+
+.adv p{
+color:#666;
+}
+
+.form-section{
+padding:100px 0;
+}
+
+.form-box{
+background:white;
+padding:50px;
+border-radius:30px;
+max-width:700px;
+margin:auto;
+}
+
+.form-box h2{
+font-size:42px;
+margin-bottom:20px;
+text-align:center;
+}
+
+.form-box p{
+text-align:center;
+color:#666;
+margin-bottom:40px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+input{
+padding:18px;
+border:1px solid #ddd;
+border-radius:14px;
+font-size:16px;
+font-family:'Manrope',sans-serif;
+}
+
+button{
+padding:18px;
+border:none;
+background:#111;
+color:white;
+font-size:16px;
+border-radius:14px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+opacity:0.85;
+}
+
+.contacts{
+padding:80px 0;
+}
+
+.contact-box{
+background:white;
+padding:50px;
+border-radius:24px;
+}
+
+.contact-box h2{
+margin-bottom:25px;
+font-size:38px;
+}
+
+.contact-box p{
+margin-bottom:15px;
+color:#555;
+font-size:17px;
+}
+
+footer{
+padding:40px 0;
+text-align:center;
+color:#777;
+border-top:1px solid #ddd;
+margin-top:60px;
+}
+
+@media(max-width:900px){
+
+.hero{
+grid-template-columns:1fr;
+}
+
+.service-grid,
+.adv-grid,
+.stats{
+grid-template-columns:1fr 1fr;
+}
+
+.hero h1{
+font-size:46px;
+}
+
+}
+
+@media(max-width:600px){
+
+nav{
+display:none;
+}
+
+.service-grid,
+.adv-grid,
+.stats{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.section-title{
+font-size:34px;
+}
+
+.form-box{
+padding:30px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<div class="logo">ТРИКОЛОР</div>
+
+<nav>
+<a href="#home">Главная</a>
+<a href="#services">Услуги</a>
+<a href="#form">Заявка</a>
+<a href="#contacts">Контакты</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Настройка и ремонт техники ТРИКОЛОР</h1>
+
+<p>
+Профессиональная настройка телевидения, оборудования,
+ремонт техники и продажа роутеров.
+Быстрый выезд и качественный сервис.
+</p>
+
+<a href="#form" class="btn">Оставить заявку</a>
+
+</div>
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" alt="Техника">
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h2>10+</h2>
+<p>лет опыта</p>
+</div>
+
+<div class="stat">
+<h2>1500+</h2>
+<p>выполненных работ</p>
+</div>
+
+<div class="stat">
+<h2>24/7</h2>
+<p>консультация клиентов</p>
+</div>
+
+</section>
+
+<section class="services" id="services">
+
+<h2 class="section-title">Наши услуги</h2>
+
+<p class="section-sub">
+Работаем с оборудованием любой сложности
+</p>
+
+<div class="service-grid">
+
+<div class="service">
+<h3>Настройка ТВ</h3>
+<p>Подключение и настройка телевидения ТРИКОЛОР.</p>
+</div>
+
+<div class="service">
+<h3>Ремонт техники</h3>
+<p>Диагностика и ремонт оборудования.</p>
+</div>
+
+<div class="service">
+<h3>Продажа роутеров</h3>
+<p>Современные Wi-Fi роутеры для дома и офиса.</p>
+</div>
+
+<div class="service">
+<h3>Настройка интернета</h3>
+<p>Подключение и настройка сетевого оборудования.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="advantages">
+
+<h2 class="section-title">Почему выбирают нас</h2>
+
+<p class="section-sub">
+Надежный сервис и профессиональный подход
+</p>
+
+<div class="adv-grid">
+
+<div class="adv">
+<h3>Быстрый выезд</h3>
+<p>Специалист приедет в удобное для вас время.</p>
+</div>
+
+<div class="adv">
+<h3>Гарантия качества</h3>
+<p>Даём гарантию на выполненные работы.</p>
+</div>
+
+<div class="adv">
+<h3>Доступные цены</h3>
+<p>Честная стоимость без скрытых платежей.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="form-section" id="form">
+
+<div class="form-box">
+
+<h2>Оставить заявку</h2>
+
+<p>
+Заполните форму и мы свяжемся с вами
+</p>
+
+<form>
+
+<input type="text" placeholder="Ваше имя" required>
+
+<input type="tel" placeholder="Номер телефона" required>
+
+<input type="email" placeholder="Электронная почта" required>
+
+<button type="submit">Отправить заявку</button>
+
+</form>
+
+</div>
+
+</section>
+
+<section class="contacts" id="contacts">
+
+<div class="contact-box">
+
+<h2>Контактная информация</h2>
+
+<p><strong>ИП:</strong> ЛЫСЕНКО РОМАН СЕРГЕЕВИЧ</p>
+
+<p><strong>ИНН:</strong> 234080544982</p>
+
+<p><strong>Email:</strong> 79384243222@yandex.ru</p>
+
+<p><strong>Телефон:</strong> 8 (905) 451-11-10</p>
+
+<p><strong>Адрес:</strong> г. Батайск, ул. Станиславского, 1А</p>
+
+<p><strong>График работы:</strong> Пн-Пт 10:00–18:00</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 ТРИКОЛОР — Настройка и ремонт техники
+
+</footer>
+
+</div>
+
+</body>
+</html>
+
